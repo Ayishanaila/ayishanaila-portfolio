@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayisha Naila | Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Glass Card */
+.glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+
+    animation: fadeIn 1s ease forwards;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 30px 20px;
+    animation: fadeIn 1s ease forwards;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Sections */
+section {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Skills grid */
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.skill {
+    background: rgba(255,255,255,0.2);
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.skill:hover {
+    transform: scale(1.1);
+    background: rgba(255,255,255,0.35);
+}
+
+/* Projects */
+.project {
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+.project:hover {
+    transform: translateX(10px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Ayisha Naila</h1>
+    <p>Software Developer | Python | MySQL</p>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about" class="glass">
+    <h2>About Me</h2>
+    <p>
+        I am a BTech graduate passionate about software development and building scalable applications.
+        I have experience in Python, MySQL, and deep learning projects.
+    </p>
+</section>
+
+<section id="skills" class="glass">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">HTML & CSS</div>
+        <div class="skill">OOPs</div>
+        <div class="skill">Data Analysis</div>
+        <div class="skill">Excel (Advanced)</div>
+    </div>
+</section>
+
+<section id="projects" class="glass">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Human Activity Detection System</h3>
+        <p>Real-time deep learning system using OpenCV with alert integration.</p>
+    </div>
+
+    <div class="project">
+        <h3>Loan Prediction System</h3>
+        <p>ML-based loan approval system using classification algorithms.</p>
+    </div>
+
+</section>
+
+<section id="contact" class="glass">
+    <h2>Contact</h2>
+    <p>Email: ayishanaila3@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Ayisha Naila</p>
+</footer>
+
+</body>
+</html>
